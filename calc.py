@@ -19,3 +19,8 @@ def power(a, b):
 
 def percent(part, whole):
     return part / whole * 100
+
+
+def is_even(n):
+    return n % 2 == 0
+
