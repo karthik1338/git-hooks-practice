@@ -22,5 +22,6 @@ def percent(part, whole):
 
 
 def is_even(n):
+    """check if a number is even"""
     return n % 2 == 0
 
